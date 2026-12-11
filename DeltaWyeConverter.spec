@@ -1,6 +1,6 @@
 # -*- mode: python ; coding: utf-8 -*-
-# PyInstaller spec for Delta <-> Wye Converter
-# Build with:  pyinstaller DeltaWyeConverter.spec
+# PyInstaller one-file spec for DELTA <-> WYE & Electrical Engineering Suite
+# Build with:  pyinstaller --clean DeltaWyeConverter.spec
 
 import os
 HERE = os.path.dirname(os.path.abspath(SPEC))
@@ -12,13 +12,19 @@ a = Analysis(
     pathex=[HERE],
     binaries=[],
     datas=[
-        ('IIEE2.ico', '.'),           # icon bundled into the EXE's temp dir
+        ('IIEE2.ico', '.'),
     ],
-    hiddenimports=[],
+    hiddenimports=[
+        'matplotlib.backends.backend_tkagg',
+        'matplotlib.backends.backend_pdf',
+        'PIL._tkinter_finder',
+    ],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
-    excludes=[],
+    excludes=[
+        'PyQt5', 'PyQt6', 'PySide2', 'PySide6', 'wx', 'IPython', 'jupyter', 'scipy', 'pandas',
+    ],
     win_no_prefer_redirects=False,
     win_private_assemblies=False,
     cipher=block_cipher,
@@ -38,10 +44,10 @@ exe = EXE(
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
-    upx=True,           # compresses the EXE if UPX is on your PATH (optional)
+    upx=True,
     upx_exclude=[],
     runtime_tmpdir=None,
-    console=False,      # no black console window — pure GUI app
+    console=False,
     disable_windowed_traceback=False,
     argv_emulation=False,
     target_arch=None,

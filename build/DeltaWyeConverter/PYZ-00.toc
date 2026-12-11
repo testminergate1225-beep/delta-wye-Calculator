@@ -1,211 +1,3557 @@
-('G:\\delta-wye-main\\build\\DeltaWyeConverter\\PYZ-00.pyz',
- [('Pol_to_Rec', 'G:\\delta-wye-main\\Pol_to_Rec.py', 'PYMODULE'),
-  ('Rec_to_Pol', 'G:\\delta-wye-main\\Rec_to_Pol.py', 'PYMODULE'),
-  ('__future__', 'C:\\Python314\\Lib\\__future__.py', 'PYMODULE'),
-  ('_ast_unparse', 'C:\\Python314\\Lib\\_ast_unparse.py', 'PYMODULE'),
-  ('_colorize', 'C:\\Python314\\Lib\\_colorize.py', 'PYMODULE'),
-  ('_compat_pickle', 'C:\\Python314\\Lib\\_compat_pickle.py', 'PYMODULE'),
-  ('_opcode_metadata', 'C:\\Python314\\Lib\\_opcode_metadata.py', 'PYMODULE'),
-  ('_py_abc', 'C:\\Python314\\Lib\\_py_abc.py', 'PYMODULE'),
-  ('_py_warnings', 'C:\\Python314\\Lib\\_py_warnings.py', 'PYMODULE'),
-  ('_pydatetime', 'C:\\Python314\\Lib\\_pydatetime.py', 'PYMODULE'),
-  ('_pydecimal', 'C:\\Python314\\Lib\\_pydecimal.py', 'PYMODULE'),
-  ('_strptime', 'C:\\Python314\\Lib\\_strptime.py', 'PYMODULE'),
-  ('_threading_local', 'C:\\Python314\\Lib\\_threading_local.py', 'PYMODULE'),
-  ('annotationlib', 'C:\\Python314\\Lib\\annotationlib.py', 'PYMODULE'),
-  ('argparse', 'C:\\Python314\\Lib\\argparse.py', 'PYMODULE'),
-  ('ast', 'C:\\Python314\\Lib\\ast.py', 'PYMODULE'),
-  ('base64', 'C:\\Python314\\Lib\\base64.py', 'PYMODULE'),
-  ('bisect', 'C:\\Python314\\Lib\\bisect.py', 'PYMODULE'),
-  ('bz2', 'C:\\Python314\\Lib\\bz2.py', 'PYMODULE'),
-  ('calendar', 'C:\\Python314\\Lib\\calendar.py', 'PYMODULE'),
-  ('codeop', 'C:\\Python314\\Lib\\codeop.py', 'PYMODULE'),
-  ('complex_electrical_calc',
-   'G:\\delta-wye-main\\complex_electrical_calc.py',
+('C:\\xProjects\\2027 '
+ 'Software\\delta-wye-Calculator\\build\\DeltaWyeConverter\\PYZ-00.pyz',
+ [('PIL',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\__init__.py',
    'PYMODULE'),
-  ('compression', 'C:\\Python314\\Lib\\compression\\__init__.py', 'PYMODULE'),
-  ('compression._common',
-   'C:\\Python314\\Lib\\compression\\_common\\__init__.py',
+  ('PIL.AvifImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\AvifImagePlugin.py',
    'PYMODULE'),
-  ('compression._common._streams',
-   'C:\\Python314\\Lib\\compression\\_common\\_streams.py',
+  ('PIL.BlpImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\BlpImagePlugin.py',
    'PYMODULE'),
-  ('compression.zstd',
-   'C:\\Python314\\Lib\\compression\\zstd\\__init__.py',
+  ('PIL.BmpImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\BmpImagePlugin.py',
    'PYMODULE'),
-  ('compression.zstd._zstdfile',
-   'C:\\Python314\\Lib\\compression\\zstd\\_zstdfile.py',
+  ('PIL.BufrStubImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\BufrStubImagePlugin.py',
    'PYMODULE'),
-  ('contextlib', 'C:\\Python314\\Lib\\contextlib.py', 'PYMODULE'),
-  ('contextvars', 'C:\\Python314\\Lib\\contextvars.py', 'PYMODULE'),
-  ('copy', 'C:\\Python314\\Lib\\copy.py', 'PYMODULE'),
-  ('csv', 'C:\\Python314\\Lib\\csv.py', 'PYMODULE'),
-  ('dataclasses', 'C:\\Python314\\Lib\\dataclasses.py', 'PYMODULE'),
-  ('datetime', 'C:\\Python314\\Lib\\datetime.py', 'PYMODULE'),
-  ('decimal', 'C:\\Python314\\Lib\\decimal.py', 'PYMODULE'),
-  ('difflib', 'C:\\Python314\\Lib\\difflib.py', 'PYMODULE'),
-  ('dis', 'C:\\Python314\\Lib\\dis.py', 'PYMODULE'),
-  ('email', 'C:\\Python314\\Lib\\email\\__init__.py', 'PYMODULE'),
+  ('PIL.CurImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\CurImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DcxImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\DcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DdsImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\DdsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.EpsImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\EpsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ExifTags',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ExifTags.py',
+   'PYMODULE'),
+  ('PIL.FitsImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\FitsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FliImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\FliImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FpxImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\FpxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FtexImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\FtexImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GbrImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\GbrImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GifImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\GifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GimpGradientFile',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\GimpGradientFile.py',
+   'PYMODULE'),
+  ('PIL.GimpPaletteFile',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\GimpPaletteFile.py',
+   'PYMODULE'),
+  ('PIL.GribStubImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\GribStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Hdf5StubImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\Hdf5StubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcnsImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\IcnsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcoImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\IcoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Image',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\Image.py',
+   'PYMODULE'),
+  ('PIL.ImageChops',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageChops.py',
+   'PYMODULE'),
+  ('PIL.ImageCms',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageCms.py',
+   'PYMODULE'),
+  ('PIL.ImageColor',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageColor.py',
+   'PYMODULE'),
+  ('PIL.ImageFile',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageFile.py',
+   'PYMODULE'),
+  ('PIL.ImageFilter',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageFilter.py',
+   'PYMODULE'),
+  ('PIL.ImageMode',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageMode.py',
+   'PYMODULE'),
+  ('PIL.ImageOps',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageOps.py',
+   'PYMODULE'),
+  ('PIL.ImagePalette',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImagePalette.py',
+   'PYMODULE'),
+  ('PIL.ImageQt',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageQt.py',
+   'PYMODULE'),
+  ('PIL.ImageSequence',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageSequence.py',
+   'PYMODULE'),
+  ('PIL.ImageShow',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageShow.py',
+   'PYMODULE'),
+  ('PIL.ImageTk',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageTk.py',
+   'PYMODULE'),
+  ('PIL.ImageWin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImageWin.py',
+   'PYMODULE'),
+  ('PIL.ImtImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\ImtImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IptcImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\IptcImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Jpeg2KImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\Jpeg2KImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\JpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegPresets',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\JpegPresets.py',
+   'PYMODULE'),
+  ('PIL.McIdasImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\McIdasImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MicImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\MicImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpegImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\MpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpoImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\MpoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MspImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\MspImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PaletteFile',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PaletteFile.py',
+   'PYMODULE'),
+  ('PIL.PalmImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PalmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcdImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PcdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcxImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PdfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfParser',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PdfParser.py',
+   'PYMODULE'),
+  ('PIL.PixarImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PixarImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PngImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PngImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PpmImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PsdImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\PsdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.QoiImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\QoiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SgiImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\SgiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SpiderImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\SpiderImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SunImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\SunImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TgaImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\TgaImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\TiffImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffTags',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\TiffTags.py',
+   'PYMODULE'),
+  ('PIL.WebPImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\WebPImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.WmfImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\WmfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XVThumbImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\XVThumbImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XbmImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\XbmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XpmImagePlugin',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\XpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL._binary',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\_binary.py',
+   'PYMODULE'),
+  ('PIL._deprecate',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\_deprecate.py',
+   'PYMODULE'),
+  ('PIL._tkinter_finder',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\_tkinter_finder.py',
+   'PYMODULE'),
+  ('PIL._typing',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\_typing.py',
+   'PYMODULE'),
+  ('PIL._util',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\_util.py',
+   'PYMODULE'),
+  ('PIL._version',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\_version.py',
+   'PYMODULE'),
+  ('PIL.features',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PIL\\features.py',
+   'PYMODULE'),
+  ('__future__',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\__future__.py',
+   'PYMODULE'),
+  ('_aix_support',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_aix_support.py',
+   'PYMODULE'),
+  ('_colorize',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_colorize.py',
+   'PYMODULE'),
+  ('_compat_pickle',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_compat_pickle.py',
+   'PYMODULE'),
+  ('_compression',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_compression.py',
+   'PYMODULE'),
+  ('_opcode_metadata',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_opcode_metadata.py',
+   'PYMODULE'),
+  ('_py_abc',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_py_abc.py',
+   'PYMODULE'),
+  ('_pydatetime',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pydatetime.py',
+   'PYMODULE'),
+  ('_pydecimal',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pydecimal.py',
+   'PYMODULE'),
+  ('_pyi_rth_utils',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PyInstaller\\fake-modules\\_pyi_rth_utils\\__init__.py',
+   'PYMODULE'),
+  ('_pyi_rth_utils._win32',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PyInstaller\\fake-modules\\_pyi_rth_utils\\_win32.py',
+   'PYMODULE'),
+  ('_pyi_rth_utils.tempfile',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\PyInstaller\\fake-modules\\_pyi_rth_utils\\tempfile.py',
+   'PYMODULE'),
+  ('_pyrepl',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pyrepl\\__init__.py',
+   'PYMODULE'),
+  ('_pyrepl.pager',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pyrepl\\pager.py',
+   'PYMODULE'),
+  ('_strptime',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_strptime.py',
+   'PYMODULE'),
+  ('_threading_local',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_threading_local.py',
+   'PYMODULE'),
+  ('argparse',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\argparse.py',
+   'PYMODULE'),
+  ('ast',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ast.py',
+   'PYMODULE'),
+  ('asyncio',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\__init__.py',
+   'PYMODULE'),
+  ('asyncio.base_events',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\base_events.py',
+   'PYMODULE'),
+  ('asyncio.base_futures',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\base_futures.py',
+   'PYMODULE'),
+  ('asyncio.base_subprocess',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\base_subprocess.py',
+   'PYMODULE'),
+  ('asyncio.base_tasks',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\base_tasks.py',
+   'PYMODULE'),
+  ('asyncio.constants',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\constants.py',
+   'PYMODULE'),
+  ('asyncio.coroutines',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\coroutines.py',
+   'PYMODULE'),
+  ('asyncio.events',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\events.py',
+   'PYMODULE'),
+  ('asyncio.exceptions',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\exceptions.py',
+   'PYMODULE'),
+  ('asyncio.format_helpers',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\format_helpers.py',
+   'PYMODULE'),
+  ('asyncio.futures',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\futures.py',
+   'PYMODULE'),
+  ('asyncio.locks',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\locks.py',
+   'PYMODULE'),
+  ('asyncio.log',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\log.py',
+   'PYMODULE'),
+  ('asyncio.mixins',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\mixins.py',
+   'PYMODULE'),
+  ('asyncio.proactor_events',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\proactor_events.py',
+   'PYMODULE'),
+  ('asyncio.protocols',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\protocols.py',
+   'PYMODULE'),
+  ('asyncio.queues',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\queues.py',
+   'PYMODULE'),
+  ('asyncio.runners',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\runners.py',
+   'PYMODULE'),
+  ('asyncio.selector_events',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\selector_events.py',
+   'PYMODULE'),
+  ('asyncio.sslproto',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\sslproto.py',
+   'PYMODULE'),
+  ('asyncio.staggered',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\staggered.py',
+   'PYMODULE'),
+  ('asyncio.streams',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\streams.py',
+   'PYMODULE'),
+  ('asyncio.subprocess',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\subprocess.py',
+   'PYMODULE'),
+  ('asyncio.taskgroups',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\taskgroups.py',
+   'PYMODULE'),
+  ('asyncio.tasks',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\tasks.py',
+   'PYMODULE'),
+  ('asyncio.threads',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\threads.py',
+   'PYMODULE'),
+  ('asyncio.timeouts',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\timeouts.py',
+   'PYMODULE'),
+  ('asyncio.transports',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\transports.py',
+   'PYMODULE'),
+  ('asyncio.trsock',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\trsock.py',
+   'PYMODULE'),
+  ('asyncio.unix_events',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\unix_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_events',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\windows_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_utils',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\windows_utils.py',
+   'PYMODULE'),
+  ('base64',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\base64.py',
+   'PYMODULE'),
+  ('bdb',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\bdb.py',
+   'PYMODULE'),
+  ('bisect',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\bisect.py',
+   'PYMODULE'),
+  ('bz2',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\bz2.py',
+   'PYMODULE'),
+  ('calendar',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\calendar.py',
+   'PYMODULE'),
+  ('cmd',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\cmd.py',
+   'PYMODULE'),
+  ('code',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\code.py',
+   'PYMODULE'),
+  ('codeop',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\codeop.py',
+   'PYMODULE'),
+  ('colorsys',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\colorsys.py',
+   'PYMODULE'),
+  ('concurrent',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\futures\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures._base',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\futures\\_base.py',
+   'PYMODULE'),
+  ('concurrent.futures.process',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\futures\\process.py',
+   'PYMODULE'),
+  ('concurrent.futures.thread',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\futures\\thread.py',
+   'PYMODULE'),
+  ('contextlib',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\contextlib.py',
+   'PYMODULE'),
+  ('contextvars',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\contextvars.py',
+   'PYMODULE'),
+  ('contourpy',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\contourpy\\__init__.py',
+   'PYMODULE'),
+  ('contourpy._version',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\contourpy\\_version.py',
+   'PYMODULE'),
+  ('contourpy.array',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\contourpy\\array.py',
+   'PYMODULE'),
+  ('contourpy.chunk',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\contourpy\\chunk.py',
+   'PYMODULE'),
+  ('contourpy.convert',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\contourpy\\convert.py',
+   'PYMODULE'),
+  ('contourpy.dechunk',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\contourpy\\dechunk.py',
+   'PYMODULE'),
+  ('contourpy.enum_util',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\contourpy\\enum_util.py',
+   'PYMODULE'),
+  ('contourpy.typecheck',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\contourpy\\typecheck.py',
+   'PYMODULE'),
+  ('contourpy.types',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\contourpy\\types.py',
+   'PYMODULE'),
+  ('copy',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py',
+   'PYMODULE'),
+  ('csv',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\csv.py',
+   'PYMODULE'),
+  ('ctypes',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\__init__.py',
+   'PYMODULE'),
+  ('ctypes._endian',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\_endian.py',
+   'PYMODULE'),
+  ('ctypes.wintypes',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\wintypes.py',
+   'PYMODULE'),
+  ('cycler',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\cycler\\__init__.py',
+   'PYMODULE'),
+  ('dataclasses',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py',
+   'PYMODULE'),
+  ('datetime',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\datetime.py',
+   'PYMODULE'),
+  ('dateutil',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\__init__.py',
+   'PYMODULE'),
+  ('dateutil._common',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\_common.py',
+   'PYMODULE'),
+  ('dateutil._tzdata_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\_tzdata_impl.py',
+   'PYMODULE'),
+  ('dateutil._version',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\_version.py',
+   'PYMODULE'),
+  ('dateutil.easter',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\easter.py',
+   'PYMODULE'),
+  ('dateutil.parser',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\parser\\__init__.py',
+   'PYMODULE'),
+  ('dateutil.parser._parser',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\parser\\_parser.py',
+   'PYMODULE'),
+  ('dateutil.parser.isoparser',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\parser\\isoparser.py',
+   'PYMODULE'),
+  ('dateutil.relativedelta',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\relativedelta.py',
+   'PYMODULE'),
+  ('dateutil.rrule',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\rrule.py',
+   'PYMODULE'),
+  ('dateutil.tz',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\tz\\__init__.py',
+   'PYMODULE'),
+  ('dateutil.tz._common',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\tz\\_common.py',
+   'PYMODULE'),
+  ('dateutil.tz._factories',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\tz\\_factories.py',
+   'PYMODULE'),
+  ('dateutil.tz._tzfile',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\tz\\_tzfile.py',
+   'PYMODULE'),
+  ('dateutil.tz._tzpath',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\tz\\_tzpath.py',
+   'PYMODULE'),
+  ('dateutil.tz.tz',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\tz\\tz.py',
+   'PYMODULE'),
+  ('dateutil.tz.win',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\dateutil\\tz\\win.py',
+   'PYMODULE'),
+  ('decimal',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\decimal.py',
+   'PYMODULE'),
+  ('difflib',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\difflib.py',
+   'PYMODULE'),
+  ('dis',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dis.py',
+   'PYMODULE'),
+  ('doctest',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\doctest.py',
+   'PYMODULE'),
+  ('ee_suite',
+   'C:\\xProjects\\2027 Software\\delta-wye-Calculator\\ee_suite\\__init__.py',
+   'PYMODULE'),
+  ('ee_suite.core',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\core\\__init__.py',
+   'PYMODULE'),
+  ('ee_suite.core.circuit_analysis',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\core\\circuit_analysis.py',
+   'PYMODULE'),
+  ('ee_suite.core.complex_math',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\core\\complex_math.py',
+   'PYMODULE'),
+  ('ee_suite.core.delta_wye',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\core\\delta_wye.py',
+   'PYMODULE'),
+  ('ee_suite.core.transients',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\core\\transients.py',
+   'PYMODULE'),
+  ('ee_suite.core.transmission_line',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\core\\transmission_line.py',
+   'PYMODULE'),
+  ('ee_suite.core.units',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\core\\units.py',
+   'PYMODULE'),
+  ('ee_suite.ui',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\ui\\__init__.py',
+   'PYMODULE'),
+  ('ee_suite.ui.app',
+   'C:\\xProjects\\2027 Software\\delta-wye-Calculator\\ee_suite\\ui\\app.py',
+   'PYMODULE'),
+  ('ee_suite.ui.schematics',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\ui\\schematics.py',
+   'PYMODULE'),
+  ('ee_suite.ui.tab_circuit',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\ui\\tab_circuit.py',
+   'PYMODULE'),
+  ('ee_suite.ui.tab_complex_calc',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\ui\\tab_complex_calc.py',
+   'PYMODULE'),
+  ('ee_suite.ui.tab_delta_wye',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\ui\\tab_delta_wye.py',
+   'PYMODULE'),
+  ('ee_suite.ui.tab_transients',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\ui\\tab_transients.py',
+   'PYMODULE'),
+  ('ee_suite.ui.tab_transmission',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\ui\\tab_transmission.py',
+   'PYMODULE'),
+  ('ee_suite.ui.widgets',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\ui\\widgets.py',
+   'PYMODULE'),
+  ('ee_suite.utils',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\utils\\__init__.py',
+   'PYMODULE'),
+  ('ee_suite.utils.exporter',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\utils\\exporter.py',
+   'PYMODULE'),
+  ('ee_suite.utils.session',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\utils\\session.py',
+   'PYMODULE'),
+  ('ee_suite.utils.theme',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\ee_suite\\utils\\theme.py',
+   'PYMODULE'),
+  ('email',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\__init__.py',
+   'PYMODULE'),
   ('email._encoded_words',
-   'C:\\Python314\\Lib\\email\\_encoded_words.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_encoded_words.py',
    'PYMODULE'),
   ('email._header_value_parser',
-   'C:\\Python314\\Lib\\email\\_header_value_parser.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_header_value_parser.py',
    'PYMODULE'),
-  ('email._parseaddr', 'C:\\Python314\\Lib\\email\\_parseaddr.py', 'PYMODULE'),
+  ('email._parseaddr',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_parseaddr.py',
+   'PYMODULE'),
   ('email._policybase',
-   'C:\\Python314\\Lib\\email\\_policybase.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_policybase.py',
    'PYMODULE'),
-  ('email.base64mime', 'C:\\Python314\\Lib\\email\\base64mime.py', 'PYMODULE'),
-  ('email.charset', 'C:\\Python314\\Lib\\email\\charset.py', 'PYMODULE'),
+  ('email.base64mime',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\base64mime.py',
+   'PYMODULE'),
+  ('email.charset',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\charset.py',
+   'PYMODULE'),
   ('email.contentmanager',
-   'C:\\Python314\\Lib\\email\\contentmanager.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\contentmanager.py',
    'PYMODULE'),
-  ('email.encoders', 'C:\\Python314\\Lib\\email\\encoders.py', 'PYMODULE'),
-  ('email.errors', 'C:\\Python314\\Lib\\email\\errors.py', 'PYMODULE'),
-  ('email.feedparser', 'C:\\Python314\\Lib\\email\\feedparser.py', 'PYMODULE'),
-  ('email.generator', 'C:\\Python314\\Lib\\email\\generator.py', 'PYMODULE'),
-  ('email.header', 'C:\\Python314\\Lib\\email\\header.py', 'PYMODULE'),
+  ('email.encoders',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\encoders.py',
+   'PYMODULE'),
+  ('email.errors',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\errors.py',
+   'PYMODULE'),
+  ('email.feedparser',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\feedparser.py',
+   'PYMODULE'),
+  ('email.generator',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\generator.py',
+   'PYMODULE'),
+  ('email.header',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\header.py',
+   'PYMODULE'),
   ('email.headerregistry',
-   'C:\\Python314\\Lib\\email\\headerregistry.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\headerregistry.py',
    'PYMODULE'),
-  ('email.iterators', 'C:\\Python314\\Lib\\email\\iterators.py', 'PYMODULE'),
-  ('email.message', 'C:\\Python314\\Lib\\email\\message.py', 'PYMODULE'),
-  ('email.parser', 'C:\\Python314\\Lib\\email\\parser.py', 'PYMODULE'),
-  ('email.policy', 'C:\\Python314\\Lib\\email\\policy.py', 'PYMODULE'),
-  ('email.quoprimime', 'C:\\Python314\\Lib\\email\\quoprimime.py', 'PYMODULE'),
-  ('email.utils', 'C:\\Python314\\Lib\\email\\utils.py', 'PYMODULE'),
-  ('fnmatch', 'C:\\Python314\\Lib\\fnmatch.py', 'PYMODULE'),
-  ('fractions', 'C:\\Python314\\Lib\\fractions.py', 'PYMODULE'),
-  ('ftplib', 'C:\\Python314\\Lib\\ftplib.py', 'PYMODULE'),
-  ('getopt', 'C:\\Python314\\Lib\\getopt.py', 'PYMODULE'),
-  ('gettext', 'C:\\Python314\\Lib\\gettext.py', 'PYMODULE'),
-  ('glob', 'C:\\Python314\\Lib\\glob.py', 'PYMODULE'),
-  ('gzip', 'C:\\Python314\\Lib\\gzip.py', 'PYMODULE'),
-  ('hashlib', 'C:\\Python314\\Lib\\hashlib.py', 'PYMODULE'),
-  ('http', 'C:\\Python314\\Lib\\http\\__init__.py', 'PYMODULE'),
-  ('http.client', 'C:\\Python314\\Lib\\http\\client.py', 'PYMODULE'),
-  ('http.cookiejar', 'C:\\Python314\\Lib\\http\\cookiejar.py', 'PYMODULE'),
-  ('importlib', 'C:\\Python314\\Lib\\importlib\\__init__.py', 'PYMODULE'),
-  ('importlib._abc', 'C:\\Python314\\Lib\\importlib\\_abc.py', 'PYMODULE'),
+  ('email.iterators',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\iterators.py',
+   'PYMODULE'),
+  ('email.message',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\message.py',
+   'PYMODULE'),
+  ('email.parser',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\parser.py',
+   'PYMODULE'),
+  ('email.policy',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\policy.py',
+   'PYMODULE'),
+  ('email.quoprimime',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\quoprimime.py',
+   'PYMODULE'),
+  ('email.utils',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\utils.py',
+   'PYMODULE'),
+  ('fileinput',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\fileinput.py',
+   'PYMODULE'),
+  ('fnmatch',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\fnmatch.py',
+   'PYMODULE'),
+  ('fontTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.agl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\agl.py',
+   'PYMODULE'),
+  ('fontTools.cffLib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\cffLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.CFF2ToCFF',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\cffLib\\CFF2ToCFF.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.CFFToCFF2',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\cffLib\\CFFToCFF2.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.specializer',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\cffLib\\specializer.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.transforms',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\cffLib\\transforms.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.width',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\cffLib\\width.py',
+   'PYMODULE'),
+  ('fontTools.colorLib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\colorLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.builder',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\colorLib\\builder.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.errors',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\colorLib\\errors.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.geometry',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\colorLib\\geometry.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.table_builder',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\colorLib\\table_builder.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.unbuilder',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\colorLib\\unbuilder.py',
+   'PYMODULE'),
+  ('fontTools.config',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\config\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.designspaceLib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\designspaceLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.designspaceLib.split',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\designspaceLib\\split.py',
+   'PYMODULE'),
+  ('fontTools.designspaceLib.statNames',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\designspaceLib\\statNames.py',
+   'PYMODULE'),
+  ('fontTools.designspaceLib.types',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\designspaceLib\\types.py',
+   'PYMODULE'),
+  ('fontTools.encodings',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\encodings\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.encodings.StandardEncoding',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\encodings\\StandardEncoding.py',
+   'PYMODULE'),
+  ('fontTools.encodings.codecs',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\encodings\\codecs.py',
+   'PYMODULE'),
+  ('fontTools.feaLib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\feaLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.feaLib.ast',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\feaLib\\ast.py',
+   'PYMODULE'),
+  ('fontTools.feaLib.error',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\feaLib\\error.py',
+   'PYMODULE'),
+  ('fontTools.feaLib.location',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\feaLib\\location.py',
+   'PYMODULE'),
+  ('fontTools.feaLib.lookupDebugInfo',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\feaLib\\lookupDebugInfo.py',
+   'PYMODULE'),
+  ('fontTools.misc',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.misc.arrayTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\arrayTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.classifyTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\classifyTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.cliTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\cliTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.configTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\configTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.cython',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\cython.py',
+   'PYMODULE'),
+  ('fontTools.misc.dictTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\dictTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.encodingTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\encodingTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.etree',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\etree.py',
+   'PYMODULE'),
+  ('fontTools.misc.filenames',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\filenames.py',
+   'PYMODULE'),
+  ('fontTools.misc.fixedTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\fixedTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.iftSparseBitSet',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\iftSparseBitSet.py',
+   'PYMODULE'),
+  ('fontTools.misc.intTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\intTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.iterTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\iterTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.lazyTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\lazyTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.loggingTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\loggingTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.macCreatorType',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\macCreatorType.py',
+   'PYMODULE'),
+  ('fontTools.misc.macRes',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\macRes.py',
+   'PYMODULE'),
+  ('fontTools.misc.plistlib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\plistlib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.misc.psCharStrings',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\psCharStrings.py',
+   'PYMODULE'),
+  ('fontTools.misc.roundTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\roundTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.sstruct',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\sstruct.py',
+   'PYMODULE'),
+  ('fontTools.misc.textTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\textTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.timeTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\timeTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.transform',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\transform.py',
+   'PYMODULE'),
+  ('fontTools.misc.treeTools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\treeTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.vector',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\vector.py',
+   'PYMODULE'),
+  ('fontTools.misc.visitor',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\visitor.py',
+   'PYMODULE'),
+  ('fontTools.misc.xmlReader',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\xmlReader.py',
+   'PYMODULE'),
+  ('fontTools.misc.xmlWriter',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\misc\\xmlWriter.py',
+   'PYMODULE'),
+  ('fontTools.otlLib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\otlLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.builder',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\otlLib\\builder.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.error',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\otlLib\\error.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.maxContextCalc',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\otlLib\\maxContextCalc.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.optimize',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\otlLib\\optimize\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.optimize.gpos',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\otlLib\\optimize\\gpos.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.optimize.gsub',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\otlLib\\optimize\\gsub.py',
+   'PYMODULE'),
+  ('fontTools.pens',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.pens.basePen',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\basePen.py',
+   'PYMODULE'),
+  ('fontTools.pens.boundsPen',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\boundsPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.filterPen',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\filterPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.pointPen',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\pointPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.recordingPen',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\recordingPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.reverseContourPen',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\reverseContourPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.t2CharStringPen',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\t2CharStringPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.transformPen',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\transformPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.ttGlyphPen',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\pens\\ttGlyphPen.py',
+   'PYMODULE'),
+  ('fontTools.subset',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\subset\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.subset.cff',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\subset\\cff.py',
+   'PYMODULE'),
+  ('fontTools.subset.svg',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\subset\\svg.py',
+   'PYMODULE'),
+  ('fontTools.subset.util',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\subset\\util.py',
+   'PYMODULE'),
+  ('fontTools.ttLib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.beyond64k',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\beyond64k.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.macUtils',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\macUtils.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.removeOverlaps',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\removeOverlaps.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.reorderGlyphs',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\reorderGlyphs.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.sfnt',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\sfnt.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.standardGlyphOrder',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\standardGlyphOrder.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.B_A_S_E_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\B_A_S_E_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.BitmapGlyphMetrics',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\BitmapGlyphMetrics.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_B_D_T_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\C_B_D_T_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_B_L_C_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\C_B_L_C_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_F_F_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\C_F_F_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_F_F__2',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\C_F_F__2.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_O_L_R_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\C_O_L_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_P_A_L_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\C_P_A_L_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.D_M_A_P_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\D_M_A_P_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.D_S_I_G_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\D_S_I_G_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.D__e_b_g',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\D__e_b_g.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.DefaultTable',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\DefaultTable.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.E_B_D_T_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\E_B_D_T_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.E_B_L_C_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\E_B_L_C_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.E_B_S_C_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\E_B_S_C_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.F_F_T_M_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\F_F_T_M_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.F__e_a_t',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\F__e_a_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G_D_E_F_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\G_D_E_F_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G_L_Y_F_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\G_L_Y_F_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G_P_O_S_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\G_P_O_S_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G_S_U_B_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\G_S_U_B_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G_V_A_R_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\G_V_A_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G__l_a_t',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\G__l_a_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G__l_o_c',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\G__l_o_c.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.H_H_E_A_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\H_H_E_A_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.H_M_T_X_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\H_M_T_X_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.H_V_A_R_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\H_V_A_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.I_F_T_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\I_F_T_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.I_F_T_X_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\I_F_T_X_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.J_S_T_F_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\J_S_T_F_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.L_O_C_A_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\L_O_C_A_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.L_T_S_H_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\L_T_S_H_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.M_A_T_H_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\M_A_T_H_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.M_A_X_P_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\M_A_X_P_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.M_V_A_R_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\M_V_A_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.O_S_2f_2',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\O_S_2f_2.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.S_T_A_T_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\S_T_A_T_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.S_V_G_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\S_V_G_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.S__i_l_f',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\S__i_l_f.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.S__i_l_l',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\S__i_l_l.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_B_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_B_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_C_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_C_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_D_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_D_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_J_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_J_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_P_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_P_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_S_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_S_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_V_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_V_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__0',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__0.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__1',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__1.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__2',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__2.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__3',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__3.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__5',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__5.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_T_F_A_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\T_T_F_A_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.TupleVariation',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\TupleVariation.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_A_R_C_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\V_A_R_C_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_D_M_X_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\V_D_M_X_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_H_E_A_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\V_H_E_A_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_M_T_X_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\V_M_T_X_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_O_R_G_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\V_O_R_G_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_V_A_R_',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\V_V_A_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._a_n_k_r',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_a_n_k_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._a_v_a_r',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_a_v_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._b_d_a_t',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_b_d_a_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._b_g_c_l',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_b_g_c_l.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._b_h_e_d',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_b_h_e_d.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._b_l_o_c',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_b_l_o_c.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._b_s_l_n',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_b_s_l_n.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._c_i_d_g',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_c_i_d_g.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._c_m_a_p',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_c_m_a_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._c_v_a_r',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_c_v_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._c_v_t',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_c_v_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._f_e_a_t',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_f_e_a_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._f_p_g_m',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_f_p_g_m.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._f_v_a_r',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_f_v_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._g_a_s_p',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_g_a_s_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._g_c_i_d',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_g_c_i_d.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._g_l_y_f',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_g_l_y_f.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._g_v_a_r',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_g_v_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._h_d_m_x',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_h_d_m_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._h_e_a_d',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_h_e_a_d.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._h_h_e_a',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_h_h_e_a.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._h_m_t_x',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_h_m_t_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._k_e_r_n',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_k_e_r_n.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._l_c_a_r',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_l_c_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._l_o_c_a',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_l_o_c_a.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._l_t_a_g',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_l_t_a_g.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._m_a_x_p',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_m_a_x_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._m_e_t_a',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_m_e_t_a.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._m_o_r_t',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_m_o_r_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._m_o_r_x',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_m_o_r_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._n_a_m_e',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_n_a_m_e.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._o_p_b_d',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_o_p_b_d.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._p_o_s_t',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_p_o_s_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._p_r_e_p',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_p_r_e_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._p_r_o_p',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_p_r_o_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._s_b_i_x',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_s_b_i_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._t_r_a_k',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_t_r_a_k.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._v_h_e_a',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_v_h_e_a.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._v_m_t_x',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\_v_m_t_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.asciiTable',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\asciiTable.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.grUtils',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\grUtils.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otBase',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\otBase.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otConverters',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\otConverters.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otData',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\otData.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otDataSchema',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\otDataSchema.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otTables',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\otTables.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otTraverse',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\otTraverse.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.sbixGlyph',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\sbixGlyph.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.sbixStrike',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\sbixStrike.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.ttProgram',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\tables\\ttProgram.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.ttCollection',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\ttCollection.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.ttFont',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\ttFont.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.ttGlyphSet',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\ttGlyphSet.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.ttVisitor',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\ttVisitor.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.woff2',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttLib\\woff2.py',
+   'PYMODULE'),
+  ('fontTools.ttx',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\ttx.py',
+   'PYMODULE'),
+  ('fontTools.unicode',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\unicode.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\unicodedata\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.Blocks',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\unicodedata\\Blocks.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.Mirrored',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\unicodedata\\Mirrored.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.OTTags',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\unicodedata\\OTTags.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.ScriptExtensions',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\unicodedata\\ScriptExtensions.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.Scripts',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\unicodedata\\Scripts.py',
+   'PYMODULE'),
+  ('fontTools.varLib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.varLib.builder',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\builder.py',
+   'PYMODULE'),
+  ('fontTools.varLib.cff',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\cff.py',
+   'PYMODULE'),
+  ('fontTools.varLib.errors',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\errors.py',
+   'PYMODULE'),
+  ('fontTools.varLib.featureVars',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\featureVars.py',
+   'PYMODULE'),
+  ('fontTools.varLib.merger',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\merger.py',
+   'PYMODULE'),
+  ('fontTools.varLib.models',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\models.py',
+   'PYMODULE'),
+  ('fontTools.varLib.multiVarStore',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\multiVarStore.py',
+   'PYMODULE'),
+  ('fontTools.varLib.mvar',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\mvar.py',
+   'PYMODULE'),
+  ('fontTools.varLib.stat',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\stat.py',
+   'PYMODULE'),
+  ('fontTools.varLib.varStore',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\fontTools\\varLib\\varStore.py',
+   'PYMODULE'),
+  ('fractions',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\fractions.py',
+   'PYMODULE'),
+  ('ftplib',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ftplib.py',
+   'PYMODULE'),
+  ('getopt',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\getopt.py',
+   'PYMODULE'),
+  ('getpass',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\getpass.py',
+   'PYMODULE'),
+  ('gettext',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\gettext.py',
+   'PYMODULE'),
+  ('glob',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\glob.py',
+   'PYMODULE'),
+  ('gzip',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\gzip.py',
+   'PYMODULE'),
+  ('hashlib',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\hashlib.py',
+   'PYMODULE'),
+  ('hmac',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\hmac.py',
+   'PYMODULE'),
+  ('html',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\html\\__init__.py',
+   'PYMODULE'),
+  ('html.entities',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\html\\entities.py',
+   'PYMODULE'),
+  ('http',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\__init__.py',
+   'PYMODULE'),
+  ('http.client',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py',
+   'PYMODULE'),
+  ('http.cookiejar',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\cookiejar.py',
+   'PYMODULE'),
+  ('http.server',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\server.py',
+   'PYMODULE'),
+  ('importlib',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\__init__.py',
+   'PYMODULE'),
+  ('importlib._abc',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\_abc.py',
+   'PYMODULE'),
   ('importlib._bootstrap',
-   'C:\\Python314\\Lib\\importlib\\_bootstrap.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\_bootstrap.py',
    'PYMODULE'),
   ('importlib._bootstrap_external',
-   'C:\\Python314\\Lib\\importlib\\_bootstrap_external.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\_bootstrap_external.py',
    'PYMODULE'),
-  ('importlib.abc', 'C:\\Python314\\Lib\\importlib\\abc.py', 'PYMODULE'),
+  ('importlib.abc',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\abc.py',
+   'PYMODULE'),
   ('importlib.machinery',
-   'C:\\Python314\\Lib\\importlib\\machinery.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\machinery.py',
    'PYMODULE'),
   ('importlib.metadata',
-   'C:\\Python314\\Lib\\importlib\\metadata\\__init__.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\__init__.py',
    'PYMODULE'),
   ('importlib.metadata._adapters',
-   'C:\\Python314\\Lib\\importlib\\metadata\\_adapters.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_adapters.py',
    'PYMODULE'),
   ('importlib.metadata._collections',
-   'C:\\Python314\\Lib\\importlib\\metadata\\_collections.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_collections.py',
    'PYMODULE'),
   ('importlib.metadata._functools',
-   'C:\\Python314\\Lib\\importlib\\metadata\\_functools.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_functools.py',
    'PYMODULE'),
   ('importlib.metadata._itertools',
-   'C:\\Python314\\Lib\\importlib\\metadata\\_itertools.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_itertools.py',
    'PYMODULE'),
   ('importlib.metadata._meta',
-   'C:\\Python314\\Lib\\importlib\\metadata\\_meta.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_meta.py',
    'PYMODULE'),
   ('importlib.metadata._text',
-   'C:\\Python314\\Lib\\importlib\\metadata\\_text.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_text.py',
    'PYMODULE'),
   ('importlib.readers',
-   'C:\\Python314\\Lib\\importlib\\readers.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\readers.py',
    'PYMODULE'),
   ('importlib.resources',
-   'C:\\Python314\\Lib\\importlib\\resources\\__init__.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\__init__.py',
    'PYMODULE'),
   ('importlib.resources._adapters',
-   'C:\\Python314\\Lib\\importlib\\resources\\_adapters.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_adapters.py',
    'PYMODULE'),
   ('importlib.resources._common',
-   'C:\\Python314\\Lib\\importlib\\resources\\_common.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_common.py',
    'PYMODULE'),
   ('importlib.resources._functional',
-   'C:\\Python314\\Lib\\importlib\\resources\\_functional.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_functional.py',
    'PYMODULE'),
   ('importlib.resources._itertools',
-   'C:\\Python314\\Lib\\importlib\\resources\\_itertools.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_itertools.py',
    'PYMODULE'),
   ('importlib.resources.abc',
-   'C:\\Python314\\Lib\\importlib\\resources\\abc.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\abc.py',
    'PYMODULE'),
   ('importlib.resources.readers',
-   'C:\\Python314\\Lib\\importlib\\resources\\readers.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\readers.py',
    'PYMODULE'),
-  ('importlib.util', 'C:\\Python314\\Lib\\importlib\\util.py', 'PYMODULE'),
-  ('inspect', 'C:\\Python314\\Lib\\inspect.py', 'PYMODULE'),
-  ('ipaddress', 'C:\\Python314\\Lib\\ipaddress.py', 'PYMODULE'),
-  ('json', 'C:\\Python314\\Lib\\json\\__init__.py', 'PYMODULE'),
-  ('json.decoder', 'C:\\Python314\\Lib\\json\\decoder.py', 'PYMODULE'),
-  ('json.encoder', 'C:\\Python314\\Lib\\json\\encoder.py', 'PYMODULE'),
-  ('json.scanner', 'C:\\Python314\\Lib\\json\\scanner.py', 'PYMODULE'),
-  ('logging', 'C:\\Python314\\Lib\\logging\\__init__.py', 'PYMODULE'),
-  ('lzma', 'C:\\Python314\\Lib\\lzma.py', 'PYMODULE'),
-  ('mimetypes', 'C:\\Python314\\Lib\\mimetypes.py', 'PYMODULE'),
-  ('netrc', 'C:\\Python314\\Lib\\netrc.py', 'PYMODULE'),
-  ('numbers', 'C:\\Python314\\Lib\\numbers.py', 'PYMODULE'),
-  ('opcode', 'C:\\Python314\\Lib\\opcode.py', 'PYMODULE'),
-  ('pathlib', 'C:\\Python314\\Lib\\pathlib\\__init__.py', 'PYMODULE'),
-  ('pathlib._os', 'C:\\Python314\\Lib\\pathlib\\_os.py', 'PYMODULE'),
-  ('pickle', 'C:\\Python314\\Lib\\pickle.py', 'PYMODULE'),
-  ('pprint', 'C:\\Python314\\Lib\\pprint.py', 'PYMODULE'),
-  ('py_compile', 'C:\\Python314\\Lib\\py_compile.py', 'PYMODULE'),
-  ('quopri', 'C:\\Python314\\Lib\\quopri.py', 'PYMODULE'),
-  ('random', 'C:\\Python314\\Lib\\random.py', 'PYMODULE'),
-  ('selectors', 'C:\\Python314\\Lib\\selectors.py', 'PYMODULE'),
-  ('shutil', 'C:\\Python314\\Lib\\shutil.py', 'PYMODULE'),
-  ('signal', 'C:\\Python314\\Lib\\signal.py', 'PYMODULE'),
-  ('socket', 'C:\\Python314\\Lib\\socket.py', 'PYMODULE'),
-  ('ssl', 'C:\\Python314\\Lib\\ssl.py', 'PYMODULE'),
-  ('statistics', 'C:\\Python314\\Lib\\statistics.py', 'PYMODULE'),
-  ('string', 'C:\\Python314\\Lib\\string\\__init__.py', 'PYMODULE'),
-  ('stringprep', 'C:\\Python314\\Lib\\stringprep.py', 'PYMODULE'),
-  ('subprocess', 'C:\\Python314\\Lib\\subprocess.py', 'PYMODULE'),
-  ('tarfile', 'C:\\Python314\\Lib\\tarfile.py', 'PYMODULE'),
-  ('tempfile', 'C:\\Python314\\Lib\\tempfile.py', 'PYMODULE'),
-  ('textwrap', 'C:\\Python314\\Lib\\textwrap.py', 'PYMODULE'),
-  ('threading', 'C:\\Python314\\Lib\\threading.py', 'PYMODULE'),
-  ('tkinter', 'C:\\Python314\\Lib\\tkinter\\__init__.py', 'PYMODULE'),
+  ('importlib.util',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\util.py',
+   'PYMODULE'),
+  ('inspect',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\inspect.py',
+   'PYMODULE'),
+  ('ipaddress',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ipaddress.py',
+   'PYMODULE'),
+  ('json',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\__init__.py',
+   'PYMODULE'),
+  ('json.decoder',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\decoder.py',
+   'PYMODULE'),
+  ('json.encoder',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\encoder.py',
+   'PYMODULE'),
+  ('json.scanner',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\scanner.py',
+   'PYMODULE'),
+  ('kiwisolver',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\kiwisolver\\__init__.py',
+   'PYMODULE'),
+  ('kiwisolver.exceptions',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\kiwisolver\\exceptions.py',
+   'PYMODULE'),
+  ('logging',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\logging\\__init__.py',
+   'PYMODULE'),
+  ('lzma',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\lzma.py',
+   'PYMODULE'),
+  ('matplotlib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\__init__.py',
+   'PYMODULE'),
+  ('matplotlib._afm',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_afm.py',
+   'PYMODULE'),
+  ('matplotlib._api',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_api\\__init__.py',
+   'PYMODULE'),
+  ('matplotlib._api.deprecation',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_api\\deprecation.py',
+   'PYMODULE'),
+  ('matplotlib._blocking_input',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_blocking_input.py',
+   'PYMODULE'),
+  ('matplotlib._cm',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_cm.py',
+   'PYMODULE'),
+  ('matplotlib._cm_bivar',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_cm_bivar.py',
+   'PYMODULE'),
+  ('matplotlib._cm_listed',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_cm_listed.py',
+   'PYMODULE'),
+  ('matplotlib._cm_multivar',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_cm_multivar.py',
+   'PYMODULE'),
+  ('matplotlib._color_data',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_color_data.py',
+   'PYMODULE'),
+  ('matplotlib._constrained_layout',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_constrained_layout.py',
+   'PYMODULE'),
+  ('matplotlib._docstring',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_docstring.py',
+   'PYMODULE'),
+  ('matplotlib._enums',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_enums.py',
+   'PYMODULE'),
+  ('matplotlib._fontconfig_pattern',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_fontconfig_pattern.py',
+   'PYMODULE'),
+  ('matplotlib._layoutgrid',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_layoutgrid.py',
+   'PYMODULE'),
+  ('matplotlib._mathtext',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_mathtext.py',
+   'PYMODULE'),
+  ('matplotlib._mathtext_data',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_mathtext_data.py',
+   'PYMODULE'),
+  ('matplotlib._pylab_helpers',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_pylab_helpers.py',
+   'PYMODULE'),
+  ('matplotlib._style_helpers',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_style_helpers.py',
+   'PYMODULE'),
+  ('matplotlib._text_helpers',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_text_helpers.py',
+   'PYMODULE'),
+  ('matplotlib._tight_bbox',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_tight_bbox.py',
+   'PYMODULE'),
+  ('matplotlib._tight_layout',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_tight_layout.py',
+   'PYMODULE'),
+  ('matplotlib._type1font',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_type1font.py',
+   'PYMODULE'),
+  ('matplotlib._version',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\_version.py',
+   'PYMODULE'),
+  ('matplotlib.artist',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\artist.py',
+   'PYMODULE'),
+  ('matplotlib.axes',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\axes\\__init__.py',
+   'PYMODULE'),
+  ('matplotlib.axes._axes',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\axes\\_axes.py',
+   'PYMODULE'),
+  ('matplotlib.axes._base',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\axes\\_base.py',
+   'PYMODULE'),
+  ('matplotlib.axes._secondary_axes',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\axes\\_secondary_axes.py',
+   'PYMODULE'),
+  ('matplotlib.axis',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\axis.py',
+   'PYMODULE'),
+  ('matplotlib.backend_bases',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backend_bases.py',
+   'PYMODULE'),
+  ('matplotlib.backend_managers',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backend_managers.py',
+   'PYMODULE'),
+  ('matplotlib.backend_tools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backend_tools.py',
+   'PYMODULE'),
+  ('matplotlib.backends',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backends\\__init__.py',
+   'PYMODULE'),
+  ('matplotlib.backends._backend_pdf_ps',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backends\\_backend_pdf_ps.py',
+   'PYMODULE'),
+  ('matplotlib.backends._backend_tk',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backends\\_backend_tk.py',
+   'PYMODULE'),
+  ('matplotlib.backends.backend_agg',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backends\\backend_agg.py',
+   'PYMODULE'),
+  ('matplotlib.backends.backend_mixed',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backends\\backend_mixed.py',
+   'PYMODULE'),
+  ('matplotlib.backends.backend_pdf',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backends\\backend_pdf.py',
+   'PYMODULE'),
+  ('matplotlib.backends.backend_tkagg',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backends\\backend_tkagg.py',
+   'PYMODULE'),
+  ('matplotlib.backends.registry',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\backends\\registry.py',
+   'PYMODULE'),
+  ('matplotlib.bezier',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\bezier.py',
+   'PYMODULE'),
+  ('matplotlib.category',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\category.py',
+   'PYMODULE'),
+  ('matplotlib.cbook',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\cbook.py',
+   'PYMODULE'),
+  ('matplotlib.cm',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\cm.py',
+   'PYMODULE'),
+  ('matplotlib.collections',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\collections.py',
+   'PYMODULE'),
+  ('matplotlib.colorbar',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\colorbar.py',
+   'PYMODULE'),
+  ('matplotlib.colorizer',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\colorizer.py',
+   'PYMODULE'),
+  ('matplotlib.colors',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\colors.py',
+   'PYMODULE'),
+  ('matplotlib.container',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\container.py',
+   'PYMODULE'),
+  ('matplotlib.contour',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\contour.py',
+   'PYMODULE'),
+  ('matplotlib.dates',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\dates.py',
+   'PYMODULE'),
+  ('matplotlib.dviread',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\dviread.py',
+   'PYMODULE'),
+  ('matplotlib.figure',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\figure.py',
+   'PYMODULE'),
+  ('matplotlib.font_manager',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\font_manager.py',
+   'PYMODULE'),
+  ('matplotlib.gridspec',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\gridspec.py',
+   'PYMODULE'),
+  ('matplotlib.hatch',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\hatch.py',
+   'PYMODULE'),
+  ('matplotlib.image',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\image.py',
+   'PYMODULE'),
+  ('matplotlib.inset',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\inset.py',
+   'PYMODULE'),
+  ('matplotlib.layout_engine',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\layout_engine.py',
+   'PYMODULE'),
+  ('matplotlib.legend',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\legend.py',
+   'PYMODULE'),
+  ('matplotlib.legend_handler',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\legend_handler.py',
+   'PYMODULE'),
+  ('matplotlib.lines',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\lines.py',
+   'PYMODULE'),
+  ('matplotlib.markers',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\markers.py',
+   'PYMODULE'),
+  ('matplotlib.mathtext',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\mathtext.py',
+   'PYMODULE'),
+  ('matplotlib.mlab',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\mlab.py',
+   'PYMODULE'),
+  ('matplotlib.offsetbox',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\offsetbox.py',
+   'PYMODULE'),
+  ('matplotlib.patches',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\patches.py',
+   'PYMODULE'),
+  ('matplotlib.path',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\path.py',
+   'PYMODULE'),
+  ('matplotlib.patheffects',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\patheffects.py',
+   'PYMODULE'),
+  ('matplotlib.projections',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\projections\\__init__.py',
+   'PYMODULE'),
+  ('matplotlib.projections.geo',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\projections\\geo.py',
+   'PYMODULE'),
+  ('matplotlib.projections.polar',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\projections\\polar.py',
+   'PYMODULE'),
+  ('matplotlib.pyplot',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\pyplot.py',
+   'PYMODULE'),
+  ('matplotlib.quiver',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\quiver.py',
+   'PYMODULE'),
+  ('matplotlib.rcsetup',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\rcsetup.py',
+   'PYMODULE'),
+  ('matplotlib.scale',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\scale.py',
+   'PYMODULE'),
+  ('matplotlib.spines',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\spines.py',
+   'PYMODULE'),
+  ('matplotlib.stackplot',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\stackplot.py',
+   'PYMODULE'),
+  ('matplotlib.streamplot',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\streamplot.py',
+   'PYMODULE'),
+  ('matplotlib.style',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\style\\__init__.py',
+   'PYMODULE'),
+  ('matplotlib.style.core',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\style\\core.py',
+   'PYMODULE'),
+  ('matplotlib.table',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\table.py',
+   'PYMODULE'),
+  ('matplotlib.texmanager',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\texmanager.py',
+   'PYMODULE'),
+  ('matplotlib.text',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\text.py',
+   'PYMODULE'),
+  ('matplotlib.textpath',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\textpath.py',
+   'PYMODULE'),
+  ('matplotlib.ticker',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\ticker.py',
+   'PYMODULE'),
+  ('matplotlib.transforms',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\transforms.py',
+   'PYMODULE'),
+  ('matplotlib.tri',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\tri\\__init__.py',
+   'PYMODULE'),
+  ('matplotlib.tri._triangulation',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\tri\\_triangulation.py',
+   'PYMODULE'),
+  ('matplotlib.tri._tricontour',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\tri\\_tricontour.py',
+   'PYMODULE'),
+  ('matplotlib.tri._trifinder',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\tri\\_trifinder.py',
+   'PYMODULE'),
+  ('matplotlib.tri._triinterpolate',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\tri\\_triinterpolate.py',
+   'PYMODULE'),
+  ('matplotlib.tri._tripcolor',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\tri\\_tripcolor.py',
+   'PYMODULE'),
+  ('matplotlib.tri._triplot',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\tri\\_triplot.py',
+   'PYMODULE'),
+  ('matplotlib.tri._trirefine',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\tri\\_trirefine.py',
+   'PYMODULE'),
+  ('matplotlib.tri._tritools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\tri\\_tritools.py',
+   'PYMODULE'),
+  ('matplotlib.typing',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\typing.py',
+   'PYMODULE'),
+  ('matplotlib.units',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\units.py',
+   'PYMODULE'),
+  ('matplotlib.widgets',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\matplotlib\\widgets.py',
+   'PYMODULE'),
+  ('mimetypes',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\mimetypes.py',
+   'PYMODULE'),
+  ('mpl_toolkits', '-', 'PYMODULE'),
+  ('mpl_toolkits.mplot3d',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\mpl_toolkits\\mplot3d\\__init__.py',
+   'PYMODULE'),
+  ('mpl_toolkits.mplot3d.art3d',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\mpl_toolkits\\mplot3d\\art3d.py',
+   'PYMODULE'),
+  ('mpl_toolkits.mplot3d.axes3d',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\mpl_toolkits\\mplot3d\\axes3d.py',
+   'PYMODULE'),
+  ('mpl_toolkits.mplot3d.axis3d',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\mpl_toolkits\\mplot3d\\axis3d.py',
+   'PYMODULE'),
+  ('mpl_toolkits.mplot3d.proj3d',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\mpl_toolkits\\mplot3d\\proj3d.py',
+   'PYMODULE'),
+  ('multiprocessing',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.connection',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.context',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\context.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\dummy\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy.connection',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\dummy\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.forkserver',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.heap',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\heap.py',
+   'PYMODULE'),
+  ('multiprocessing.managers',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\managers.py',
+   'PYMODULE'),
+  ('multiprocessing.pool',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\pool.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_fork',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\popen_fork.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_forkserver',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\popen_forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_posix',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\popen_spawn_posix.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_win32',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\popen_spawn_win32.py',
+   'PYMODULE'),
+  ('multiprocessing.process',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\process.py',
+   'PYMODULE'),
+  ('multiprocessing.queues',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\queues.py',
+   'PYMODULE'),
+  ('multiprocessing.reduction',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\reduction.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_sharer',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\resource_sharer.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_tracker',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\resource_tracker.py',
+   'PYMODULE'),
+  ('multiprocessing.shared_memory',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\shared_memory.py',
+   'PYMODULE'),
+  ('multiprocessing.sharedctypes',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\sharedctypes.py',
+   'PYMODULE'),
+  ('multiprocessing.spawn',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\spawn.py',
+   'PYMODULE'),
+  ('multiprocessing.synchronize',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\synchronize.py',
+   'PYMODULE'),
+  ('multiprocessing.util',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\util.py',
+   'PYMODULE'),
+  ('netrc',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\netrc.py',
+   'PYMODULE'),
+  ('nturl2path',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\nturl2path.py',
+   'PYMODULE'),
+  ('numbers',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\numbers.py',
+   'PYMODULE'),
+  ('numpy',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\__init__.py',
+   'PYMODULE'),
+  ('numpy.__config__',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\__config__.py',
+   'PYMODULE'),
+  ('numpy._array_api_info',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_array_api_info.py',
+   'PYMODULE'),
+  ('numpy._core',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\__init__.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_add_newdocs.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs_scalars',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_add_newdocs_scalars.py',
+   'PYMODULE'),
+  ('numpy._core._asarray',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_asarray.py',
+   'PYMODULE'),
+  ('numpy._core._dtype',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_dtype.py',
+   'PYMODULE'),
+  ('numpy._core._dtype_ctypes',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_dtype_ctypes.py',
+   'PYMODULE'),
+  ('numpy._core._exceptions',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_exceptions.py',
+   'PYMODULE'),
+  ('numpy._core._internal',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_internal.py',
+   'PYMODULE'),
+  ('numpy._core._methods',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_methods.py',
+   'PYMODULE'),
+  ('numpy._core._string_helpers',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_string_helpers.py',
+   'PYMODULE'),
+  ('numpy._core._type_aliases',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_type_aliases.py',
+   'PYMODULE'),
+  ('numpy._core._ufunc_config',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\_ufunc_config.py',
+   'PYMODULE'),
+  ('numpy._core.arrayprint',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\arrayprint.py',
+   'PYMODULE'),
+  ('numpy._core.defchararray',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\defchararray.py',
+   'PYMODULE'),
+  ('numpy._core.einsumfunc',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\einsumfunc.py',
+   'PYMODULE'),
+  ('numpy._core.fromnumeric',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py',
+   'PYMODULE'),
+  ('numpy._core.function_base',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\function_base.py',
+   'PYMODULE'),
+  ('numpy._core.getlimits',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\getlimits.py',
+   'PYMODULE'),
+  ('numpy._core.memmap',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\memmap.py',
+   'PYMODULE'),
+  ('numpy._core.multiarray',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\multiarray.py',
+   'PYMODULE'),
+  ('numpy._core.numeric',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\numeric.py',
+   'PYMODULE'),
+  ('numpy._core.numerictypes',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\numerictypes.py',
+   'PYMODULE'),
+  ('numpy._core.overrides',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\overrides.py',
+   'PYMODULE'),
+  ('numpy._core.printoptions',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\printoptions.py',
+   'PYMODULE'),
+  ('numpy._core.records',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\records.py',
+   'PYMODULE'),
+  ('numpy._core.shape_base',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\shape_base.py',
+   'PYMODULE'),
+  ('numpy._core.strings',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\strings.py',
+   'PYMODULE'),
+  ('numpy._core.umath',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_core\\umath.py',
+   'PYMODULE'),
+  ('numpy._distributor_init',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_distributor_init.py',
+   'PYMODULE'),
+  ('numpy._expired_attrs_2_0',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_expired_attrs_2_0.py',
+   'PYMODULE'),
+  ('numpy._globals',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_globals.py',
+   'PYMODULE'),
+  ('numpy._pytesttester',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_pytesttester.py',
+   'PYMODULE'),
+  ('numpy._typing',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\__init__.py',
+   'PYMODULE'),
+  ('numpy._typing._add_docstring',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_add_docstring.py',
+   'PYMODULE'),
+  ('numpy._typing._array_like',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_array_like.py',
+   'PYMODULE'),
+  ('numpy._typing._char_codes',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_char_codes.py',
+   'PYMODULE'),
+  ('numpy._typing._dtype_like',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_dtype_like.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_nbit.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit_base',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_nbit_base.py',
+   'PYMODULE'),
+  ('numpy._typing._nested_sequence',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_nested_sequence.py',
+   'PYMODULE'),
+  ('numpy._typing._scalars',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_scalars.py',
+   'PYMODULE'),
+  ('numpy._typing._shape',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_shape.py',
+   'PYMODULE'),
+  ('numpy._typing._ufunc',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_typing\\_ufunc.py',
+   'PYMODULE'),
+  ('numpy._utils',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_utils\\__init__.py',
+   'PYMODULE'),
+  ('numpy._utils._conversions',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_utils\\_conversions.py',
+   'PYMODULE'),
+  ('numpy._utils._inspect',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\_utils\\_inspect.py',
+   'PYMODULE'),
+  ('numpy.char',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\char\\__init__.py',
+   'PYMODULE'),
+  ('numpy.core',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\core\\__init__.py',
+   'PYMODULE'),
+  ('numpy.core._utils',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\core\\_utils.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\ctypeslib\\__init__.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib._ctypeslib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\ctypeslib\\_ctypeslib.py',
+   'PYMODULE'),
+  ('numpy.dtypes',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\dtypes.py',
+   'PYMODULE'),
+  ('numpy.exceptions',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\exceptions.py',
+   'PYMODULE'),
+  ('numpy.f2py',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py.__version__',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\__version__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\_backends\\__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._backend',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\_backends\\_backend.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._meson',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\_backends\\_meson.py',
+   'PYMODULE'),
+  ('numpy.f2py._isocbind',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\_isocbind.py',
+   'PYMODULE'),
+  ('numpy.f2py.auxfuncs',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\auxfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.capi_maps',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\capi_maps.py',
+   'PYMODULE'),
+  ('numpy.f2py.cb_rules',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\cb_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.cfuncs',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\cfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.common_rules',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\common_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.crackfortran',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\crackfortran.py',
+   'PYMODULE'),
+  ('numpy.f2py.diagnose',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\diagnose.py',
+   'PYMODULE'),
+  ('numpy.f2py.f2py2e',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\f2py2e.py',
+   'PYMODULE'),
+  ('numpy.f2py.f90mod_rules',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\f90mod_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.func2subr',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\func2subr.py',
+   'PYMODULE'),
+  ('numpy.f2py.rules',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.symbolic',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\symbolic.py',
+   'PYMODULE'),
+  ('numpy.f2py.use_rules',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\f2py\\use_rules.py',
+   'PYMODULE'),
+  ('numpy.fft',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\fft\\__init__.py',
+   'PYMODULE'),
+  ('numpy.fft._helper',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\fft\\_helper.py',
+   'PYMODULE'),
+  ('numpy.fft._pocketfft',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\fft\\_pocketfft.py',
+   'PYMODULE'),
+  ('numpy.lib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\__init__.py',
+   'PYMODULE'),
+  ('numpy.lib._array_utils_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_array_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraypad_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_arraypad_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraysetops_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_arraysetops_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arrayterator_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_arrayterator_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._datasource',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_datasource.py',
+   'PYMODULE'),
+  ('numpy.lib._format_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_format_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._function_base_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_function_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._histograms_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_histograms_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._index_tricks_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_index_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._iotools',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_iotools.py',
+   'PYMODULE'),
+  ('numpy.lib._nanfunctions_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_nanfunctions_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._npyio_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_npyio_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._polynomial_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_polynomial_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._scimath_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_scimath_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._shape_base_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_shape_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._stride_tricks_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_stride_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._twodim_base_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_twodim_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._type_check_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_type_check_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._ufunclike_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_ufunclike_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._utils_impl',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._version',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\_version.py',
+   'PYMODULE'),
+  ('numpy.lib.array_utils',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\array_utils.py',
+   'PYMODULE'),
+  ('numpy.lib.format',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\format.py',
+   'PYMODULE'),
+  ('numpy.lib.introspect',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\introspect.py',
+   'PYMODULE'),
+  ('numpy.lib.mixins',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\mixins.py',
+   'PYMODULE'),
+  ('numpy.lib.npyio',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\npyio.py',
+   'PYMODULE'),
+  ('numpy.lib.recfunctions',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\recfunctions.py',
+   'PYMODULE'),
+  ('numpy.lib.scimath',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\scimath.py',
+   'PYMODULE'),
+  ('numpy.lib.stride_tricks',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\lib\\stride_tricks.py',
+   'PYMODULE'),
+  ('numpy.linalg',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\linalg\\__init__.py',
+   'PYMODULE'),
+  ('numpy.linalg._linalg',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\linalg\\_linalg.py',
+   'PYMODULE'),
+  ('numpy.ma',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\ma\\__init__.py',
+   'PYMODULE'),
+  ('numpy.ma.core',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\ma\\core.py',
+   'PYMODULE'),
+  ('numpy.ma.extras',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\ma\\extras.py',
+   'PYMODULE'),
+  ('numpy.ma.mrecords',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\ma\\mrecords.py',
+   'PYMODULE'),
+  ('numpy.matlib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\matlib.py',
+   'PYMODULE'),
+  ('numpy.matrixlib',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\matrixlib\\__init__.py',
+   'PYMODULE'),
+  ('numpy.matrixlib.defmatrix',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\matrixlib\\defmatrix.py',
+   'PYMODULE'),
+  ('numpy.polynomial',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\polynomial\\__init__.py',
+   'PYMODULE'),
+  ('numpy.polynomial._polybase',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\polynomial\\_polybase.py',
+   'PYMODULE'),
+  ('numpy.polynomial.chebyshev',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\polynomial\\chebyshev.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\polynomial\\hermite.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite_e',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\polynomial\\hermite_e.py',
+   'PYMODULE'),
+  ('numpy.polynomial.laguerre',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\polynomial\\laguerre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.legendre',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\polynomial\\legendre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polynomial',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\polynomial\\polynomial.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polyutils',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\polynomial\\polyutils.py',
+   'PYMODULE'),
+  ('numpy.random',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\random\\__init__.py',
+   'PYMODULE'),
+  ('numpy.random._pickle',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\random\\_pickle.py',
+   'PYMODULE'),
+  ('numpy.rec',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\rec\\__init__.py',
+   'PYMODULE'),
+  ('numpy.strings',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\strings\\__init__.py',
+   'PYMODULE'),
+  ('numpy.testing',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\testing\\__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\testing\\_private\\__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private.extbuild',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\testing\\_private\\extbuild.py',
+   'PYMODULE'),
+  ('numpy.testing._private.utils',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py',
+   'PYMODULE'),
+  ('numpy.testing.overrides',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\testing\\overrides.py',
+   'PYMODULE'),
+  ('numpy.typing',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\typing\\__init__.py',
+   'PYMODULE'),
+  ('numpy.version',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\numpy\\version.py',
+   'PYMODULE'),
+  ('opcode',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\opcode.py',
+   'PYMODULE'),
+  ('packaging',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\packaging\\__init__.py',
+   'PYMODULE'),
+  ('packaging.version',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\packaging\\version.py',
+   'PYMODULE'),
+  ('pathlib',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\__init__.py',
+   'PYMODULE'),
+  ('pathlib._abc',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_abc.py',
+   'PYMODULE'),
+  ('pathlib._local',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_local.py',
+   'PYMODULE'),
+  ('pdb',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pdb.py',
+   'PYMODULE'),
+  ('pickle',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pickle.py',
+   'PYMODULE'),
+  ('pkgutil',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pkgutil.py',
+   'PYMODULE'),
+  ('platform',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\platform.py',
+   'PYMODULE'),
+  ('plistlib',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\plistlib.py',
+   'PYMODULE'),
+  ('pprint',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pprint.py',
+   'PYMODULE'),
+  ('py_compile',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\py_compile.py',
+   'PYMODULE'),
+  ('pydoc',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc.py',
+   'PYMODULE'),
+  ('pydoc_data',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc_data\\__init__.py',
+   'PYMODULE'),
+  ('pydoc_data.module_docs',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc_data\\module_docs.py',
+   'PYMODULE'),
+  ('pydoc_data.topics',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc_data\\topics.py',
+   'PYMODULE'),
+  ('pyparsing',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\__init__.py',
+   'PYMODULE'),
+  ('pyparsing.actions',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\actions.py',
+   'PYMODULE'),
+  ('pyparsing.common',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\common.py',
+   'PYMODULE'),
+  ('pyparsing.core',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\core.py',
+   'PYMODULE'),
+  ('pyparsing.diagram',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\diagram\\__init__.py',
+   'PYMODULE'),
+  ('pyparsing.exceptions',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\exceptions.py',
+   'PYMODULE'),
+  ('pyparsing.helpers',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\helpers.py',
+   'PYMODULE'),
+  ('pyparsing.results',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\results.py',
+   'PYMODULE'),
+  ('pyparsing.testing',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\testing.py',
+   'PYMODULE'),
+  ('pyparsing.unicode',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\unicode.py',
+   'PYMODULE'),
+  ('pyparsing.util',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\util.py',
+   'PYMODULE'),
+  ('pyparsing.warnings',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\pyparsing\\warnings.py',
+   'PYMODULE'),
+  ('queue',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\queue.py',
+   'PYMODULE'),
+  ('quopri',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\quopri.py',
+   'PYMODULE'),
+  ('random',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\random.py',
+   'PYMODULE'),
+  ('rlcompleter',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\rlcompleter.py',
+   'PYMODULE'),
+  ('runpy',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\runpy.py',
+   'PYMODULE'),
+  ('secrets',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\secrets.py',
+   'PYMODULE'),
+  ('selectors',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\selectors.py',
+   'PYMODULE'),
+  ('shlex',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\shlex.py',
+   'PYMODULE'),
+  ('shutil',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\shutil.py',
+   'PYMODULE'),
+  ('signal',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\signal.py',
+   'PYMODULE'),
+  ('socket',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\socket.py',
+   'PYMODULE'),
+  ('socketserver',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\socketserver.py',
+   'PYMODULE'),
+  ('ssl',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ssl.py',
+   'PYMODULE'),
+  ('statistics',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\statistics.py',
+   'PYMODULE'),
+  ('string',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\string.py',
+   'PYMODULE'),
+  ('stringprep',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stringprep.py',
+   'PYMODULE'),
+  ('subprocess',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\subprocess.py',
+   'PYMODULE'),
+  ('sysconfig',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sysconfig\\__init__.py',
+   'PYMODULE'),
+  ('tarfile',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tarfile.py',
+   'PYMODULE'),
+  ('tempfile',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tempfile.py',
+   'PYMODULE'),
+  ('textwrap',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\textwrap.py',
+   'PYMODULE'),
+  ('threading',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\threading.py',
+   'PYMODULE'),
+  ('timeit',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\timeit.py',
+   'PYMODULE'),
+  ('tkinter',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tkinter\\__init__.py',
+   'PYMODULE'),
   ('tkinter.commondialog',
-   'C:\\Python314\\Lib\\tkinter\\commondialog.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tkinter\\commondialog.py',
    'PYMODULE'),
   ('tkinter.constants',
-   'C:\\Python314\\Lib\\tkinter\\constants.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tkinter\\constants.py',
    'PYMODULE'),
-  ('tkinter.dialog', 'C:\\Python314\\Lib\\tkinter\\dialog.py', 'PYMODULE'),
+  ('tkinter.dialog',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tkinter\\dialog.py',
+   'PYMODULE'),
   ('tkinter.filedialog',
-   'C:\\Python314\\Lib\\tkinter\\filedialog.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tkinter\\filedialog.py',
+   'PYMODULE'),
+  ('tkinter.font',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tkinter\\font.py',
    'PYMODULE'),
   ('tkinter.messagebox',
-   'C:\\Python314\\Lib\\tkinter\\messagebox.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tkinter\\messagebox.py',
    'PYMODULE'),
   ('tkinter.simpledialog',
-   'C:\\Python314\\Lib\\tkinter\\simpledialog.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tkinter\\simpledialog.py',
    'PYMODULE'),
-  ('token', 'C:\\Python314\\Lib\\token.py', 'PYMODULE'),
-  ('tokenize', 'C:\\Python314\\Lib\\tokenize.py', 'PYMODULE'),
-  ('tracemalloc', 'C:\\Python314\\Lib\\tracemalloc.py', 'PYMODULE'),
-  ('typing', 'C:\\Python314\\Lib\\typing.py', 'PYMODULE'),
-  ('urllib', 'C:\\Python314\\Lib\\urllib\\__init__.py', 'PYMODULE'),
-  ('urllib.error', 'C:\\Python314\\Lib\\urllib\\error.py', 'PYMODULE'),
-  ('urllib.parse', 'C:\\Python314\\Lib\\urllib\\parse.py', 'PYMODULE'),
-  ('urllib.request', 'C:\\Python314\\Lib\\urllib\\request.py', 'PYMODULE'),
-  ('urllib.response', 'C:\\Python314\\Lib\\urllib\\response.py', 'PYMODULE'),
-  ('zipfile', 'C:\\Python314\\Lib\\zipfile\\__init__.py', 'PYMODULE'),
+  ('tkinter.ttk',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tkinter\\ttk.py',
+   'PYMODULE'),
+  ('token',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\token.py',
+   'PYMODULE'),
+  ('tokenize',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tokenize.py',
+   'PYMODULE'),
+  ('tracemalloc',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tracemalloc.py',
+   'PYMODULE'),
+  ('tty',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tty.py',
+   'PYMODULE'),
+  ('typing',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\typing.py',
+   'PYMODULE'),
+  ('tzdata',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Africa',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America.Argentina',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America.Indiana',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America.Kentucky',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Kentucky\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America.North_Dakota',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\North_Dakota\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Antarctica',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Arctic',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Arctic\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Asia',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Atlantic',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Australia',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Brazil',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Brazil\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Canada',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Chile',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Chile\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Etc',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Europe',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Indian',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Mexico',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Mexico\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Pacific',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.US',
+   'C:\\xProjects\\2027 '
+   'Software\\delta-wye-Calculator\\.venv_win\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\__init__.py',
+   'PYMODULE'),
+  ('unittest',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\__init__.py',
+   'PYMODULE'),
+  ('unittest._log',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\_log.py',
+   'PYMODULE'),
+  ('unittest.async_case',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\async_case.py',
+   'PYMODULE'),
+  ('unittest.case',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\case.py',
+   'PYMODULE'),
+  ('unittest.loader',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\loader.py',
+   'PYMODULE'),
+  ('unittest.main',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\main.py',
+   'PYMODULE'),
+  ('unittest.result',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\result.py',
+   'PYMODULE'),
+  ('unittest.runner',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\runner.py',
+   'PYMODULE'),
+  ('unittest.signals',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\signals.py',
+   'PYMODULE'),
+  ('unittest.suite',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\suite.py',
+   'PYMODULE'),
+  ('unittest.util',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\util.py',
+   'PYMODULE'),
+  ('urllib',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\__init__.py',
+   'PYMODULE'),
+  ('urllib.error',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\error.py',
+   'PYMODULE'),
+  ('urllib.parse',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\parse.py',
+   'PYMODULE'),
+  ('urllib.request',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py',
+   'PYMODULE'),
+  ('urllib.response',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\response.py',
+   'PYMODULE'),
+  ('uuid',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\uuid.py',
+   'PYMODULE'),
+  ('webbrowser',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\webbrowser.py',
+   'PYMODULE'),
+  ('xml',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\__init__.py',
+   'PYMODULE'),
+  ('xml.etree',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\__init__.py',
+   'PYMODULE'),
+  ('xml.etree.ElementInclude',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\ElementInclude.py',
+   'PYMODULE'),
+  ('xml.etree.ElementPath',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\ElementPath.py',
+   'PYMODULE'),
+  ('xml.etree.ElementTree',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\ElementTree.py',
+   'PYMODULE'),
+  ('xml.etree.cElementTree',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\cElementTree.py',
+   'PYMODULE'),
+  ('xml.parsers',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\parsers\\__init__.py',
+   'PYMODULE'),
+  ('xml.parsers.expat',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\parsers\\expat.py',
+   'PYMODULE'),
+  ('xml.sax',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\__init__.py',
+   'PYMODULE'),
+  ('xml.sax._exceptions',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.handler',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\handler.py',
+   'PYMODULE'),
+  ('xml.sax.saxutils',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\saxutils.py',
+   'PYMODULE'),
+  ('xml.sax.xmlreader',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\xmlreader.py',
+   'PYMODULE'),
+  ('xmlrpc',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xmlrpc\\__init__.py',
+   'PYMODULE'),
+  ('xmlrpc.client',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xmlrpc\\client.py',
+   'PYMODULE'),
+  ('zipfile',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipfile\\__init__.py',
+   'PYMODULE'),
   ('zipfile._path',
-   'C:\\Python314\\Lib\\zipfile\\_path\\__init__.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipfile\\_path\\__init__.py',
    'PYMODULE'),
   ('zipfile._path.glob',
-   'C:\\Python314\\Lib\\zipfile\\_path\\glob.py',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipfile\\_path\\glob.py',
+   'PYMODULE'),
+  ('zipimport',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipimport.py',
+   'PYMODULE'),
+  ('zoneinfo',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zoneinfo\\__init__.py',
+   'PYMODULE'),
+  ('zoneinfo._common',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zoneinfo\\_common.py',
+   'PYMODULE'),
+  ('zoneinfo._tzpath',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zoneinfo\\_tzpath.py',
+   'PYMODULE'),
+  ('zoneinfo._zoneinfo',
+   'C:\\Users\\Alexander '
+   'Fernandez\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zoneinfo\\_zoneinfo.py',
    'PYMODULE')])

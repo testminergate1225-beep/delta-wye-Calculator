@@ -5,8 +5,8 @@
 ;              or run:  iscc DeltaWyeConverter_Installer.iss
 ; ============================================================
 
-#define AppName      "Delta Wye Converter"
-#define AppVersion   "1.0.3
+#define AppName      "Delta Wye Converter & EE Suite"
+#define AppVersion   "2.0.0"
 #define AppPublisher "Engr. APF"
 #define AppExeName   "DeltaWyeConverter.exe"
 #define AppID        "{{A3F8C2D1-5E6B-4A7C-9D0E-1F2B3C4D5E6F}"
